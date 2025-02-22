@@ -1,0 +1,28 @@
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.exe
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.deps.json
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.runtimeconfig.json
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.dll
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.pdb
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.AssemblyInfo.cs
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.dll
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\refint\Konsol bilgi kontrol uygulaması.dll
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.pdb
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.genruntimeconfig.cache
+C:\Users\furka\source\repos\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\ref\Konsol bilgi kontrol uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.deps.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.runtimeconfig.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\bin\Debug\net8.0\Konsol bilgi kontrol uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.AssemblyInfoInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.AssemblyInfo.cs
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\refint\Konsol bilgi kontrol uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\Konsol bilgi kontrol uygulaması.genruntimeconfig.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol bilgi kontrol uygulaması\Konsol bilgi kontrol uygulaması\obj\Debug\net8.0\ref\Konsol bilgi kontrol uygulaması.dll

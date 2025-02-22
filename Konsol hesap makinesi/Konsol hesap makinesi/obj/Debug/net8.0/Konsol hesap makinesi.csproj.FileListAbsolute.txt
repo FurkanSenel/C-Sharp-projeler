@@ -1,0 +1,28 @@
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.exe
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.deps.json
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.runtimeconfig.json
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.pdb
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.AssemblyInfo.cs
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\refint\Konsol hesap makinesi.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.pdb
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.genruntimeconfig.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\ref\Konsol hesap makinesi.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.deps.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.runtimeconfig.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\bin\Debug\net8.0\Konsol hesap makinesi.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.AssemblyInfoInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.AssemblyInfo.cs
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\refint\Konsol hesap makinesi.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\Konsol hesap makinesi.genruntimeconfig.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol hesap makinesi\Konsol hesap makinesi\obj\Debug\net8.0\ref\Konsol hesap makinesi.dll

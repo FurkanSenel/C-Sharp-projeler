@@ -1,0 +1,14 @@
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\bin\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.exe
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\bin\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.deps.json
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\bin\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.runtimeconfig.json
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\bin\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.dll
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\bin\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.pdb
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.AssemblyInfo.cs
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.dll
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\refint\Otomobil hız, süre ve mesafe hesaplama.dll
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.pdb
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\Otomobil hız, süre ve mesafe hesaplama.genruntimeconfig.cache
+C:\Users\furka\source\repos\Otomobil hız, süre ve mesafe hesaplama\Otomobil hız, süre ve mesafe hesaplama\obj\Debug\net8.0\ref\Otomobil hız, süre ve mesafe hesaplama.dll

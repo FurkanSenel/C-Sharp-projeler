@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\FURKAN\\B\u0130LG\u0130\\YAZILIM\\C#\\C# PROJELER\u0130\\Konsol ATM uygulamas\u0131\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22D86CA8-4C48-4AF8-8149-DFEF4008BBC2}|ATM uygulamas\u0131\\ATM uygulamas\u0131.csproj|c:\\furkan\\b\u0130lg\u0130\\yazilim\\c#\\c# projeler\u0130\\konsol atm uygulamas\u0131\\atm uygulamas\u0131\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D86CA8-4C48-4AF8-8149-DFEF4008BBC2}|ATM uygulamas\u0131\\ATM uygulamas\u0131.csproj|solutionrelative:atm uygulamas\u0131\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\FURKAN\\B\u0130LG\u0130\\YAZILIM\\C#\\C# PROJELER\u0130\\Konsol ATM uygulamas\u0131\\ATM uygulamas\u0131\\Program.cs",
+              "RelativeDocumentMoniker": "ATM uygulamas\u0131\\Program.cs",
+              "ToolTip": "C:\\FURKAN\\B\u0130LG\u0130\\YAZILIM\\C#\\C# PROJELER\u0130\\Konsol ATM uygulamas\u0131\\ATM uygulamas\u0131\\Program.cs*",
+              "RelativeToolTip": "ATM uygulamas\u0131\\Program.cs*",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAACAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-03T12:01:52.905Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe.config
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.pdb
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.AssemblyReference.cache
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.exe
+C:\Users\furka\source\repos\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe.config
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.AssemblyReference.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe.config
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\bin\Debug\ATM uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.AssemblyReference.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol ATM uygulaması\ATM uygulaması\obj\Debug\ATM uygulaması.pdb

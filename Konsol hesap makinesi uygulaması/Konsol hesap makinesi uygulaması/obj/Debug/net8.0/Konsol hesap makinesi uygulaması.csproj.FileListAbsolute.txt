@@ -1,0 +1,14 @@
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.AssemblyInfo.cs
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\bin\Debug\net8.0\Konsol hesap makinesi uygulaması.exe
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\bin\Debug\net8.0\Konsol hesap makinesi uygulaması.deps.json
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\bin\Debug\net8.0\Konsol hesap makinesi uygulaması.runtimeconfig.json
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\bin\Debug\net8.0\Konsol hesap makinesi uygulaması.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\bin\Debug\net8.0\Konsol hesap makinesi uygulaması.pdb
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\refint\Konsol hesap makinesi uygulaması.dll
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.pdb
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\Konsol hesap makinesi uygulaması.genruntimeconfig.cache
+C:\Users\furka\source\repos\Konsol hesap makinesi uygulaması\Konsol hesap makinesi uygulaması\obj\Debug\net8.0\ref\Konsol hesap makinesi uygulaması.dll

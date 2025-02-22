@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\furka\\source\\repos\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{566B2D76-25B5-4577-9FE1-848EFFC3C2BC}|Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama.csproj|c:\\users\\furka\\source\\repos\\otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{566B2D76-25B5-4577-9FE1-848EFFC3C2BC}|Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama.csproj|solutionrelative:otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\furka\\source\\repos\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Program.cs",
+              "RelativeDocumentMoniker": "Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Program.cs",
+              "ToolTip": "C:\\Users\\furka\\source\\repos\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Program.cs",
+              "RelativeToolTip": "Otomobil h\u0131z, s\u00FCre ve mesafe hesaplama\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-29T16:34:06.509Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

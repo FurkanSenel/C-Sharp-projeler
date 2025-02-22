@@ -1,0 +1,7 @@
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\obj\Debug\Login uygulaması.csproj.AssemblyReference.cache
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\obj\Debug\Login uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\bin\Debug\Login uygulaması.exe.config
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\bin\Debug\Login uygulaması.exe
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\bin\Debug\Login uygulaması.pdb
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\obj\Debug\Login uygulaması.exe
+C:\Users\furka\source\repos\Login uygulaması\Login uygulaması\obj\Debug\Login uygulaması.pdb

@@ -1,0 +1,28 @@
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.exe
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.deps.json
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.runtimeconfig.json
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.dll
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.pdb
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.AssemblyInfo.cs
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.dll
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\refint\Konsol öğrenci uygulaması.dll
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.pdb
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.genruntimeconfig.cache
+C:\Users\furka\source\repos\Konsol öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\ref\Konsol öğrenci uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.deps.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.runtimeconfig.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\bin\Debug\net8.0\Konsol öğrenci uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.AssemblyInfoInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.AssemblyInfo.cs
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\refint\Konsol öğrenci uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\Konsol öğrenci uygulaması.genruntimeconfig.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol Öğrenci uygulaması\Konsol öğrenci uygulaması\obj\Debug\net8.0\ref\Konsol öğrenci uygulaması.dll

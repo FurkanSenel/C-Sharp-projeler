@@ -1,0 +1,28 @@
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.exe
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.deps.json
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.runtimeconfig.json
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.dll
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.pdb
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.AssemblyInfo.cs
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.dll
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\refint\Konsol YKS puan hesaplama Uygulaması.dll
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.pdb
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.genruntimeconfig.cache
+C:\Users\furka\source\repos\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\ref\Konsol YKS puan hesaplama Uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.exe
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.deps.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.runtimeconfig.json
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\bin\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.AssemblyInfoInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.AssemblyInfo.cs
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.csproj.CoreCompileInputs.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\refint\Konsol YKS puan hesaplama Uygulaması.dll
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.pdb
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\Konsol YKS puan hesaplama Uygulaması.genruntimeconfig.cache
+C:\FURKAN\BİLGİ\YAZILIM\C#\C# PROJELERİ\Konsol YKS puan hesaplama Uygulaması\Konsol YKS puan hesaplama Uygulaması\obj\Debug\net8.0\ref\Konsol YKS puan hesaplama Uygulaması.dll

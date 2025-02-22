@@ -1,0 +1,7 @@
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\bin\Debug\Aritmetik ortalama uygulaması.exe.config
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\bin\Debug\Aritmetik ortalama uygulaması.exe
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\bin\Debug\Aritmetik ortalama uygulaması.pdb
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\obj\Debug\Aritmetik ortalama uygulaması.csproj.AssemblyReference.cache
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\obj\Debug\Aritmetik ortalama uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\obj\Debug\Aritmetik ortalama uygulaması.exe
+C:\Users\furka\source\repos\Aritmetik ortalama uygulaması\Aritmetik ortalama uygulaması\obj\Debug\Aritmetik ortalama uygulaması.pdb
