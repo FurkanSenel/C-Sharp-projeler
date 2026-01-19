@@ -1,0 +1,55 @@
+using System;
+using System.Windows.Forms;
+
+namespace BankamatikUygulamasi
+{
+    public partial class Form1 : Form
+    {
+        // Başlangıç bakiyesi
+        double bakiye = 1000;
+
+        public Form1()
+        {
+            InitializeComponent();
+            lblBakiye.Text = "Bakiye: " + bakiye + " TL";
+        }
+
+        // BAKİYE GÖSTER
+        private void btnBakiye_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Mevcut Bakiyeniz: " + bakiye + " TL");
+        }
+
+        // PARA YATIR
+        private void btnYatir_Click(object sender, EventArgs e)
+        {
+            double tutar = Convert.ToDouble(txtTutar.Text);
+            bakiye += tutar;
+            lblBakiye.Text = "Bakiye: " + bakiye + " TL";
+            MessageBox.Show("Para yatırma başarılı");
+        }
+
+        // PARA ÇEK
+        private void btnCek_Click(object sender, EventArgs e)
+        {
+            double tutar = Convert.ToDouble(txtTutar.Text);
+
+            if (tutar > bakiye)
+            {
+                MessageBox.Show("Yetersiz bakiye!");
+            }
+            else
+            {
+                bakiye -= tutar;
+                lblBakiye.Text = "Bakiye: " + bakiye + " TL";
+                MessageBox.Show("Para çekme başarılı");
+            }
+        }
+
+        // ÇIKIŞ
+        private void btnCikis_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}
